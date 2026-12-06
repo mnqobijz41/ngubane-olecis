@@ -32,7 +32,7 @@ async function initGallery() {
     const backBtn = document.getElementById('backBtn');
     const backButton = document.getElementById('backButton');
     const sectionTitle = document.getElementById('sectionTitle');
-    const breadcrumb = document.getElementById('breadcrumbCurrent');
+    const breadcrumb = document.getElementById('breadcrumbCurrent') || {};
 
     let byCat = {};
     let currentPhotos = [];
